@@ -39,6 +39,7 @@
     </div>
   </header>
   <main>
+    {% block messages %}
     {% if messages %}
     <div style="margin-bottom: 18px; display: grid; gap: 8px;">
       {% for message in messages %}
@@ -48,6 +49,7 @@
       {% endfor %}
     </div>
     {% endif %}
+    {% endblock messages %}
     {% block content %}{% endblock %}
   </main>
   {% endblock %}
